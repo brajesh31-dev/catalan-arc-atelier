@@ -1,0 +1,16 @@
+name: Path or layout discrepancy
+description: Report reproducible symbolic path behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: word
+    attributes:
+      label: Eight symbolic steps and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed completion count or witness, browser and viewport
+    validations:
+      required: true
