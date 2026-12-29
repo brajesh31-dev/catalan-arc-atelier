@@ -1,0 +1,44 @@
+:root{--paper:#211e2b;--ink:#f0e5d5;--line:#655b75;--accent:#ef9476;--violet:#ad9bc4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--accent)}img{display:block;width:100%;height:auto}
+header,footer{max-width:1360px;margin:auto;padding:1.2rem 2rem;border-bottom:1px solid var(--line);
+ display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}
+.brand{font:bold 1.1rem/1 system-ui;letter-spacing:-.045em;text-decoration:none}
+nav{display:flex;gap:1rem;flex-wrap:wrap}nav a{font-size:.9rem}.small,footer span{font:bold .68rem/1.4 monospace;letter-spacing:.12em}
+main{max-width:1360px;margin:auto;padding:2rem}h1,h2{font:normal 3rem/.94 Georgia,serif;
+ letter-spacing:-.055em;overflow-wrap:anywhere}h1{font-size:clamp(3.4rem,9.5vw,10rem);margin:.4rem 0 1rem}
+h1 span{color:var(--accent)}h2{font-size:clamp(2rem,4.5vw,5rem);margin:.4rem 0 1rem}
+.hero-end,.closing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:2rem;margin:1rem 0 2rem}
+.hero-end p,.intro p,.case p,.notes p{max-width:60ch}.button{display:inline-block;padding:.8rem 1.2rem;
+ background:var(--accent);color:#211e2b;font-weight:bold;text-decoration:none;width:fit-content}
+.button:hover{background:#f9ad94;color:#211e2b}.hero-end .button{justify-self:end}.hero img{border:1px solid var(--line)}
+.feature{padding:3rem 0;border-bottom:1px solid var(--line)}.specimens{display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}.specimens a{text-decoration:none}
+.specimens img,.case img{border:1px solid var(--line)}.specimens span{display:block;padding:.6rem 0;
+ border-bottom:1px solid var(--line);font-weight:bold}.closing{padding:2rem;background:#403448;margin-top:2rem}
+.intro{border-bottom:1px solid var(--line);padding-bottom:1rem;margin-bottom:1rem}
+.case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:2rem;align-items:center;
+ padding:2rem 0;border-bottom:1px solid var(--line)}.notes{max-width:78ch}.notes h2{font-size:2rem;margin-top:2rem}
+.bench{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1rem}
+.plate,aside{min-width:0;background:#2d2837;border:1px solid var(--line);padding:1rem}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.plots figure{margin:0;min-width:0}.plots figcaption{font-size:.75rem;font-weight:bold}
+.plots svg{display:block;width:100%;height:auto;background:#f3e6d4;border:1px solid var(--line)}
+.grid{stroke:#d5c8bc;stroke-width:1}.baseline{stroke:#594765;stroke-width:1.5}
+.generated{stroke:#8d77a1;stroke-width:3}.fixed{stroke:#a24d43;stroke-width:5}.vertex{fill:#211e2b}
+.receipt{border-top:2px solid var(--line);font-weight:bold;padding:.5rem 0;overflow-wrap:anywhere}
+.tablewrap{overflow:auto;max-width:100%;min-width:0;border:1px solid var(--line)}
+table{border-collapse:collapse;min-width:340px;width:100%}td,th{padding:.5rem;text-align:left;
+ border-bottom:1px solid var(--line)}caption{text-align:left;font-size:.8rem;padding:.4rem}thead{background:#403448}
+label{display:block;font-weight:bold;margin-top:.6rem}select,button{font:inherit;color:var(--ink);
+ background:#403448;border:1px solid var(--line);padding:.55rem;max-width:100%;min-width:0}
+select{width:100%}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
+#apply{background:var(--accent);color:#211e2b}.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.step-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem}
+.step-controls>div{min-width:0}label{font-size:.85rem}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-5rem}.skip:focus{top:1rem;background:#403448;padding:.5rem;z-index:3}
+footer{border-top:1px solid var(--line);border-bottom:0;margin-top:2rem}
+@media(max-width:800px){main{padding:1.2rem}header,footer{padding:1rem}.bench,.case{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){main{padding:.75rem}.plots,.closing,.hero-end,.specimens{grid-template-columns:minmax(0,1fr)}
+ .hero-end .button{justify-self:start}.closing,.plate,aside{padding:.75rem}.step-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
