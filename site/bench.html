@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Lab — Catalan Arc Atelier</title>
+<meta name="description" content="Interactive bounded Dyck path completion lab with actual geometry."><link rel="canonical" href="https://brajesh31-dev.github.io/catalan-arc-atelier/bench.html">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/seal.svg"></head><body>
+<a class="skip" href="#main">Skip to content</a><header><a class="brand" href="./">CATALAN / ARC</a>
+<nav aria-label="Main"><a href="./work.html">Works</a><a href="./bench.html">Path lab</a><a href="./notes.html">Notes</a></nav>
+<span class="small">FICTIONAL STUDIO / 04</span></header><main id="main"><section class="intro"><p class="small">LIVE STUDY / EIGHT SYMBOLIC STEPS</p><h1>Find a return<span>.</span></h1><p>Each position is a fixed rise, fixed fall, or open choice. Count every valid completion that stays at or above height0 and ends at height0.</p></section>
+<div class="bench"><section class="plate"><p class="small">APPLIED / DRAFT WITNESS PATHS</p>
+<div class="plots"><figure><figcaption>Applied first valid path</figcaption><svg id="graph" viewBox="0 0 360 188" role="img" aria-label="Applied path"></svg></figure>
+<figure><figcaption>Draft first valid path</figcaption><svg id="draft-graph" viewBox="0 0 360 188" role="img" aria-label="Draft path"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt"></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable valid completions">
+<table><caption>All applied valid completions, rise and fall word</caption><thead><tr><th scope="col">Index</th><th scope="col">Word</th><th scope="col">Peak</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>U is a rise and D a fall. The line joins actual integer heights, with each chosen fixed step distinguished from a generated step by a thicker stroke. A zero-completion board shows the baseline alone.</p></section>
+<aside><p class="small">EDIT / DRAFT</p><div id="steps" class="step-controls"></div>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p><h2>Study words</h2><div id="presets" class="actions"></div>
+<p>Native selects choose open, rise or fall. Contradictory constraints are legitimate study states with zero completions. Apply a changed draft, Undo or Reset.</p></aside></div></main><script type="module" src="./app.mjs"></script><footer><a href="./">CATALAN / ARC</a><a href="./notes.html">Process and privacy</a><span>ORIGINAL SYMBOLIC STUDIES</span></footer></body></html>
